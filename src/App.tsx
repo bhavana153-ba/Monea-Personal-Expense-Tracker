@@ -191,7 +191,7 @@ export default function App() {
         <section className="welcome-row">
           <div>
             <div className="eyebrow"><span /> YOUR FINANCIAL SNAPSHOT</div>
-            <h1>Good to see you <span>✦</span></h1>
+            <h1>Welcome back<span>✦</span></h1>
             <p>Here's what's happening with your money.</p>
           </div>
 
